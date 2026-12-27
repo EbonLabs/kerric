@@ -54,6 +54,8 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's the little sibling 
 
 After that Kerric keeps itself up to date. Putting a system on a stick erases it, so check there is nothing on it you want to keep.
 
+Not sure where to start, or stuck on something? [Read the guide](https://ebonlabs.github.io/kerric/guide/).
+
 Something not right, or missing? [Tell me about it](https://github.com/EbonLabs/kerric/issues).
 
 ### 🌱 Still to come
