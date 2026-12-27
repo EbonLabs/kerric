@@ -1,0 +1,41 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Kerric</title>
+        <sparkle:bundleIdentifier>com.ebonlabs.kerric</sparkle:bundleIdentifier>
+        <item>
+            <title>0.1</title>
+            <pubDate>Sun, 27 Dec 2026 18:31:03 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[The first Kerric. It looks after the everyday USB jobs on your Mac, one simple page at a time.
+
+* Makes Windows and Linux drives from a file you have, and reads it all back to check.
+* Downloads popular systems for you, such as Linux Mint, Ubuntu and Bazzite.
+* Gets a drive ready for a TV, a car, a console or another computer.
+
+**Also in there**
+
+* Windows 11 comes from Microsoft's own page. Kerric opens it, spots the finished file and carries on. You can choose to skip some of the setup questions too.
+* Eject a drive, and see which app is in the way when it won't go.
+* Clear out the hidden files a Mac leaves behind, without erasing yours.
+* Make a drive normal again after an installer has left it looking tiny or broken.
+* Kerric says when a fast drive is plugged into a slow port.
+* It keeps itself up to date.
+
+**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. Putting a system on a drive erases it, so check there is nothing on it you want to keep.
+
+**To install it,** open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.1-beta/Kerric.dmg" length="8598369" type="application/octet-stream" sparkle:edSignature="XJcNv88tiNc3OixcR/bW/1VYWShjA3EUHUDYNoFEMiPbiVpOg93EjTSjMVNrzEVQbgqAuYBYPYsJFCKGTUT3CQ=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 6TN5Y7K7TGXSuNgZG0JzjlV//1u/U+piO9Q/Atlkj90kw/inOgP+AKxlfyYqfcfPkxD88nxf4s8d+bUdoDKtDg==
+length: 2575
+-->
