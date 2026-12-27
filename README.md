@@ -1,4 +1,4 @@
-<p align="center"><a href="https://ebonlabs.github.io/kerric/"><img src="images/card.png" width="100%" alt="Kerric by Ebon Labs, coming soon. Whatever your USB stick needs next"></a></p>
+<p align="center"><a href="https://ebonlabs.github.io/kerric/"><img src="images/card.png" width="100%" alt="Kerric by Ebon Labs, out now in beta. Whatever your USB stick needs next"></a></p>
 
 <p align="center"><a href="https://ebonlabs.github.io/kerric/"><b>Have a play with a pretend one</b></a>, right in your browser. No USB sticks will be harmed.</p>
 
@@ -15,9 +15,9 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's the little sibling 
 <table>
 <tr>
 <td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: light)" srcset="images/burning-light.webp"><img src="images/burning.webp" width="100%" alt="Kerric writing an image, with the time left and the speed"></picture>
-<h4>💿 Write an image</h4>
-<p>Linux, a Raspberry Pi card or whatever you've downloaded. It's all read back afterwards, so you know it worked.</p>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/write-light.webp"><img src="images/write.webp" width="100%" alt="Kerric offering to use a file you have, or to download one of ten popular systems"></picture>
+<h4>💿 Put a system on it</h4>
+<p>Windows, Linux, a Raspberry Pi card or whatever you've downloaded. No file yet? Pick a popular one and Kerric fetches it, or takes you to Microsoft's page for Windows 11.</p>
 </td>
 <td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: light)" srcset="images/uses-light.webp"><img src="images/uses.webp" width="100%" alt="Kerric asking where the drive will be used: TV, car, console, or Mac and Windows"></picture>
@@ -32,6 +32,8 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's the little sibling 
 <p>Your Mac says something is using it. Kerric says what, and which file.</p>
 </td>
 <td width="50%" valign="top">
+<h4>✅ Check it worked</h4>
+<p>Everything is read back off the stick afterwards, so you know it's all there.</p>
 <h4>🪄 Make it normal again</h4>
 <p>For when an installer has left your stick looking tiny or broken.</p>
 <h4>🧹 Tidy up</h4>
@@ -42,22 +44,27 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's the little sibling 
 </tr>
 </table>
 
+### 📥 Get it
+
+**[Download Kerric for Mac](https://github.com/EbonLabs/kerric/releases/latest/download/Kerric.dmg)**. It's free, it's a beta, and it needs macOS 14 or later, on Apple silicon or Intel.
+
+1. Open **Kerric.dmg** and drag Kerric into Applications.
+2. Open Kerric. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
+3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
+
+After that Kerric keeps itself up to date. Putting a system on a stick erases it, so check there is nothing on it you want to keep.
+
+Something not right, or missing? [Tell me about it](https://github.com/EbonLabs/kerric/issues).
+
 ### 🌱 Still to come
 
-- Windows drives
-- Popular systems, downloaded for you
 - Checking a stick is really the size it says it is
-- An actual download, which would help
 
-### 👀 Can I have it?
-
-Not yet, it's still being built. When it's ready it'll turn up here, for Macs with macOS 14 or later. To hear about it, choose **Watch** at the top of this page, then **Custom** and **Releases**.
-
-Need something today? [Nightboot](https://ebonlabs.github.io/nightboot/) puts pretty much every operating system you might need on one USB drive, and it's out now in beta.
+Need lots of systems on one drive? That's what [Nightboot](https://ebonlabs.github.io/nightboot/) is for.
 
 ### ☕ Fancy buying me a coffee?
 
-Kerric isn't out yet, so there's no rush. But if you'd like to help it along, you can chip in on Ko-fi. It's completely optional.
+If Kerric saved you some bother and you'd like to help it along, you can chip in on Ko-fi. It's completely optional.
 
 [![Support Ebon Labs on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G3N62D7ZDZ)
 
