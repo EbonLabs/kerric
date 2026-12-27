@@ -1,9 +1,30 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Kerric</title>
         <sparkle:bundleIdentifier>com.ebonlabs.kerric</sparkle:bundleIdentifier>
+        <item>
+            <title>0.2</title>
+            <pubDate>Sun, 27 Dec 2026 18:48:23 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[A small one, to see the first update through.
+
+* Credits now open inside Kerric, and each one expands to show its licence.
+
+**If you have 0.1,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.2-beta/Kerric.dmg" length="8640309" type="application/octet-stream" sparkle:edSignature="2AOhZhO4+Fg2y2fLN7eueifcPhEKxxCh9QXwn9uqWEj2wP2CJ4q2g/bEnM1sVraPp5fo0tZp2DiXF5hDaRXiBg=="/>
+        </item>
         <item>
             <title>0.1</title>
             <pubDate>Sun, 27 Dec 2026 18:31:03 +0000</pubDate>
@@ -32,10 +53,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 **Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
 ]]></description>
-            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.1-beta/Kerric.dmg" length="8598369" type="application/octet-stream" sparkle:edSignature="XJcNv88tiNc3OixcR/bW/1VYWShjA3EUHUDYNoFEMiPbiVpOg93EjTSjMVNrzEVQbgqAuYBYPYsJFCKGTUT3CQ=="></enclosure>
+            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.1-beta/Kerric.dmg" length="8598369" type="application/octet-stream" sparkle:edSignature="XJcNv88tiNc3OixcR/bW/1VYWShjA3EUHUDYNoFEMiPbiVpOg93EjTSjMVNrzEVQbgqAuYBYPYsJFCKGTUT3CQ=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: 6TN5Y7K7TGXSuNgZG0JzjlV//1u/U+piO9Q/Atlkj90kw/inOgP+AKxlfyYqfcfPkxD88nxf4s8d+bUdoDKtDg==
-length: 2575
+</rss>
+<!-- sparkle-signatures:
+edSignature: LkWjMVQSOijW19j3FKAXg9J0wtKot4x2UPunEX1f3sUH/mZRowkqjaxkGqTeyR4nR4UPu6XVjDnc9BcMCQ+NDg==
+length: 4017
 -->
