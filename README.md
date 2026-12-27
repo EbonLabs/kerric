@@ -55,6 +55,12 @@ Not yet, it's still being built. When it's ready it'll turn up here, for Macs wi
 
 Need something today? [Nightboot](https://ebonlabs.github.io/nightboot/) puts pretty much every operating system you might need on one USB drive, and it's out now in beta.
 
+### ☕ Fancy buying me a coffee?
+
+Kerric isn't out yet, so there's no rush. But if you'd like to help it along, you can chip in on Ko-fi. It's completely optional.
+
+[![Support Ebon Labs on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G3N62D7ZDZ)
+
 <details>
 <summary><b>What does Kerric mean?</b></summary>
 <br>
