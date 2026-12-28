@@ -7,6 +7,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Kerric</title>
         <sparkle:bundleIdentifier>com.ebonlabs.kerric</sparkle:bundleIdentifier>
         <item>
+            <title>0.5</title>
+            <pubDate>Mon, 28 Dec 2026 01:49:10 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[A new look for the icon and the name in the corner.
+
+* The app icon now has light and dark colours, and follows your Mac.
+* A new Kerric badge in the corner of the window changes with light and dark mode.
+* A drive you've just written no longer shows the name of an earlier one with the same layout.
+
+**If you have an earlier version,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.5-beta/Kerric.dmg" length="9268733" type="application/octet-stream" sparkle:edSignature="6idR9vAkDF4fJSNOZD2PjZdbtJyFN//eGKRFdXR0N3cIz/fqr+H2crhFobyAjiWyctjxBHsvOFYQvMJ3OLZ4Ag=="/>
+        </item>
+        <item>
             <title>0.4</title>
             <pubDate>Mon, 28 Dec 2026 00:09:31 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -54,28 +75,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.3-beta/Kerric.dmg" length="8648102" type="application/octet-stream" sparkle:edSignature="5EXEHNl+T2zKVnz5Ns4xLsTg5yjoiynVfIS07MBFAFq3p6G9N2x2IwEyXXWknfJ2cve1pS5zIK2uQGParTqzBA=="/>
         </item>
-        <item>
-            <title>0.2</title>
-            <pubDate>Sun, 27 Dec 2026 18:48:23 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[A small one, to see the first update through.
-
-* Credits now open inside Kerric, and each one expands to show its licence.
-
-**If you have 0.1,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
-
-**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.2-beta/Kerric.dmg" length="8640309" type="application/octet-stream" sparkle:edSignature="2AOhZhO4+Fg2y2fLN7eueifcPhEKxxCh9QXwn9uqWEj2wP2CJ4q2g/bEnM1sVraPp5fo0tZp2DiXF5hDaRXiBg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Joeyoe/2P00NWjYCTARwjCD9r8tvoVaQwgnrR1ww/otYckwJk5mMn7q6WjmX01lHZGGvciyxcs0abQwJq99bAw==
-length: 5637
+edSignature: p9iSMJGffhoEVUgn2b+BBagJfk/Dmcm30hZmaDVtMiQcwld8xM/TCWOEhLylJozvoaz5HWwerC6/48psFQMxDQ==
+length: 5829
 -->
