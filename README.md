@@ -77,3 +77,5 @@ Nothing. Kerric is free, and it's staying that way. There's no trial and no lice
 Nothing to do with USBs. Neither did Rufus :rofl:
 
 </details>
+
+[Licence and terms](LICENSE.md)
