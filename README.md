@@ -64,9 +64,9 @@ Something not right, or missing? [Tell me about it](https://github.com/EbonLabs/
 
 Need lots of systems on one drive? That's what [Nightboot](https://ebonlabs.github.io/nightboot/) is for.
 
-### ☕ Fancy buying me a coffee?
+### ☕ What it costs
 
-If Kerric saved you some bother and you'd like to help it along, you can chip in on Ko-fi. It's completely optional.
+Nothing. Kerric is free, and it's staying that way. There's no trial and no licence to buy. If it saved you some bother and you'd like to help it along, you can chip in on Ko-fi. It's completely optional.
 
 [![Support Ebon Labs on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G3N62D7ZDZ)
 

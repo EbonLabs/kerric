@@ -16,3 +16,4 @@
     .stage, .pair .card, .look [data-kerric] { margin-inline: -10px } .look [data-kerric] { width: auto } .stage { padding: 84px 12px 24px } .pair .card { padding: 26px 22px 28px } .devices { gap: 10px } .devices button { padding: 26px 8px 20px }
 }
 @media (max-width: 480px) { .switches > .tool { display: none } }
+.costs .tips { margin-top: 24px } @media (max-width: 720px) { .costs .card { margin-inline: -10px } .costs .button { display: flex } }
