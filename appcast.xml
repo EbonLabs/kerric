@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Kerric</title>
         <sparkle:bundleIdentifier>com.ebonlabs.kerric</sparkle:bundleIdentifier>
         <item>
+            <title>0.4</title>
+            <pubDate>Mon, 28 Dec 2026 00:09:31 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Fixes from a full check of the app.
+
+* Drives over 2 TB are safe to use. Car is turned off for them, as its format can't be that large.
+* Another drive you plug in no longer takes the place of the one you're using.
+* Closing the window no longer stops Kerric waiting for your Windows download or a busy drive.
+* You can try again straight away after a download or format that didn't work.
+* Kerric knows how large Home Assistant is once unpacked, and says before downloading if it won't fit.
+* Windows 11 for ARM is picked up from Downloads too.
+* Packed images work whatever the file inside is called.
+* If a drive is pulled out while it's being ejected, Kerric tells you to check your files.
+* A name you typed stays when your Mac switches between light and dark.
+
+**If you have an earlier version,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.4-beta/Kerric.dmg" length="8645845" type="application/octet-stream" sparkle:edSignature="L4NyDOiHnw7Dnq1pzyH1IHyHA0jMz54aQ3n5zj47Ljwd2Pe4yzaVXyj7YTxtSaILjgLJYnZCmLw8nCum64hrBg=="/>
+        </item>
+        <item>
             <title>0.3</title>
             <pubDate>Sun, 27 Dec 2026 23:02:53 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -46,39 +73,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.2-beta/Kerric.dmg" length="8640309" type="application/octet-stream" sparkle:edSignature="2AOhZhO4+Fg2y2fLN7eueifcPhEKxxCh9QXwn9uqWEj2wP2CJ4q2g/bEnM1sVraPp5fo0tZp2DiXF5hDaRXiBg=="/>
         </item>
-        <item>
-            <title>0.1</title>
-            <pubDate>Sun, 27 Dec 2026 18:31:03 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The first Kerric. It looks after the everyday USB jobs on your Mac, one simple page at a time.
-
-* Makes Windows and Linux drives from a file you have, and reads it all back to check.
-* Downloads popular systems for you, such as Linux Mint, Ubuntu and Bazzite.
-* Gets a drive ready for a TV, a car, a console or another computer.
-
-**Also in there**
-
-* Windows 11 comes from Microsoft's own page. Kerric opens it, spots the finished file and carries on. You can choose to skip some of the setup questions too.
-* Eject a drive, and see which app is in the way when it won't go.
-* Clear out the hidden files a Mac leaves behind, without erasing yours.
-* Make a drive normal again after an installer has left it looking tiny or broken.
-* Kerric says when a fast drive is plugged into a slow port.
-* It keeps itself up to date.
-
-**You need** a Mac with macOS 14 or later, Apple silicon or Intel, and a USB drive. Putting a system on a drive erases it, so check there is nothing on it you want to keep.
-
-**To install it,** open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.1-beta/Kerric.dmg" length="8598369" type="application/octet-stream" sparkle:edSignature="XJcNv88tiNc3OixcR/bW/1VYWShjA3EUHUDYNoFEMiPbiVpOg93EjTSjMVNrzEVQbgqAuYBYPYsJFCKGTUT3CQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: TLCLsHnvFO7IFHXhNLc/3h/5udXnHc7r7izD81ikmB8bA/0zcZRiDy0zq5pqJ0GPTk6OcwfCj+UZzpAChmeDCQ==
-length: 5585
+edSignature: Joeyoe/2P00NWjYCTARwjCD9r8tvoVaQwgnrR1ww/otYckwJk5mMn7q6WjmX01lHZGGvciyxcs0abQwJq99bAw==
+length: 5637
 -->
