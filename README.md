@@ -8,16 +8,16 @@ Kerric is a simple Mac app for the everyday USB jobs. Plug a stick in, say what 
 
 It's from [Ebon Labs](https://ebonlabs.github.io/), and it's the little sibling of [Nightboot](https://github.com/EbonLabs/nightboot).
 
-<picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.webp"><img src="images/home.webp" width="100%" alt="Kerric's first page, with a drive called Road trip and buttons to write an image, get it ready or eject it"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.webp"><img src="images/home.webp" width="100%" alt="Kerric's first page, with a drive called Road trip and buttons to write an image, run a system from it, get it ready or eject it"></picture>
 
 ### 🧰 What it does
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: light)" srcset="images/write-light.webp"><img src="images/write.webp" width="100%" alt="Kerric offering to use a file you have, or to download one of ten popular systems"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/write-light.webp"><img src="images/write.webp" width="100%" alt="Kerric offering to use a file you have, or to download one of nine popular systems"></picture>
 <h4>💿 Put a system on it</h4>
-<p>Windows, Linux, a Raspberry Pi card or whatever you've downloaded. No file yet? Pick a popular one and Kerric fetches it, or takes you to Microsoft's page for Windows 11.</p>
+<p>Windows, Linux or whatever you've downloaded. No file yet? Pick a popular one and Kerric fetches it, or takes you to Microsoft's page for Windows 11.</p>
 </td>
 <td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: light)" srcset="images/uses-light.webp"><img src="images/uses.webp" width="100%" alt="Kerric asking where the drive will be used: TV, car, console, or Mac and Windows"></picture>
@@ -32,6 +32,8 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's the little sibling 
 <p>Your Mac says something is using it. Kerric says what, and which file.</p>
 </td>
 <td width="50%" valign="top">
+<h4>🍓 Run a system from it</h4>
+<p>Set up a card for a Raspberry Pi, or a drive for a mini PC. Pick from 31 systems and fill in your Wi-Fi before the first start.</p>
 <h4>✅ Check it worked</h4>
 <p>Everything is read back off the stick afterwards, so you know it's all there.</p>
 <h4>🪄 Make it normal again</h4>
