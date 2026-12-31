@@ -7,6 +7,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Kerric</title>
         <sparkle:bundleIdentifier>com.ebonlabs.kerric</sparkle:bundleIdentifier>
         <item>
+            <title>0.10</title>
+            <pubDate>Thu, 31 Dec 2026 23:15:58 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Kerric can now set up a Raspberry Pi card, or a drive that a mini PC runs from.
+
+* The new button "Run a system from this card" has 31 systems for a Raspberry Pi or a PC, from Raspberry Pi OS to Home Assistant and retro games.
+* Fill in your Wi-Fi, a login and more before the first start, if the system can use them. All of it can be skipped, unless the system needs it.
+* Settings also work with a file of your own, when Kerric recognises the system.
+* Home Assistant has moved from Write an image to the new button.
+
+The button says "drive" when Kerric sees a drive instead of a card. The Wi-Fi name and password are kept on the card, where anyone who has it can read them. A login password only goes on scrambled.
+
+**If you have an earlier version,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.10-beta/Kerric.dmg" length="10059575" type="application/octet-stream" sparkle:edSignature="GRx2Ba4C2bZtwhvTyobZAleJGWHhKEnbFnaoz7sg1DV/belQemAbKFgnZoZgh9g11cvY6KEgJE2dlMlxTF9nBw=="/>
+        </item>
+        <item>
             <title>0.9</title>
             <pubDate>Thu, 31 Dec 2026 18:24:20 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -46,28 +70,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.8-beta/Kerric.dmg" length="9446814" type="application/octet-stream" sparkle:edSignature="o20BOT2tUXRzv/TLbhVeLQO3ZfSAKXieEu7DujP7htbTI0lqQahyeUOm75ROH/IbgUldhx0NfrfZLffsI8MjCw=="/>
         </item>
-        <item>
-            <title>0.7</title>
-            <pubDate>Tue, 29 Dec 2026 02:43:10 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>0.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[A small update. The app looks and works the same as before.
-
-* The window you see when you first install Kerric has a new look, shared by all the Ebon Labs apps.
-
-**If you have an earlier version,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
-
-**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.7-beta/Kerric.dmg" length="9341124" type="application/octet-stream" sparkle:edSignature="Lab67Pv7bllN1qTn1g2F6w7iMGV3c/rHnhsOo2Z/BSnJZbzVigN44lLVYS/YFfyccW2kPvpPZ8fhEr6ESZcuAw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: hY48diJficT/awE9dpkvcSqKhCZRz+aSLRbDtDq9t3RhnoIfJ8aeOkhYb9PXRysFwzGqCpqerOeoSmRrO1crAA==
-length: 5358
+edSignature: /j9Q2KUn0wGdz9Orzos6JelGQv1Ot81vPSWp9/9/MsdIpLnCBnjPYCste/6omvhhRyhq+uq788IQG4+gJhoCDg==
+length: 5919
 -->
