@@ -7,6 +7,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Kerric</title>
         <sparkle:bundleIdentifier>com.ebonlabs.kerric</sparkle:bundleIdentifier>
         <item>
+            <title>0.9</title>
+            <pubDate>Thu, 31 Dec 2026 18:24:20 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Plugging in a second drive is now easier to deal with.
+
+* When you plug in another drive, Kerric asks whether to switch to it. If you say not now, you can switch later in the list at the top of the window.
+
+**If you have an earlier version,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.9-beta/Kerric.dmg" length="9465301" type="application/octet-stream" sparkle:edSignature="ucvDSnqW8AW/3z4nghKtjm5vT0hwgEPPM9NDUe5KqQxDL4A7FeaZ5rztKv0bJ7ILpPJFSUPtM0m94AcWdMrMCg=="/>
+        </item>
+        <item>
             <title>0.8</title>
             <pubDate>Thu, 31 Dec 2026 17:58:57 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -46,28 +65,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.7-beta/Kerric.dmg" length="9341124" type="application/octet-stream" sparkle:edSignature="Lab67Pv7bllN1qTn1g2F6w7iMGV3c/rHnhsOo2Z/BSnJZbzVigN44lLVYS/YFfyccW2kPvpPZ8fhEr6ESZcuAw=="/>
         </item>
-        <item>
-            <title>0.6</title>
-            <pubDate>Mon, 28 Dec 2026 03:40:09 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[A small update behind the scenes. Kerric looks and works the same as before.
-
-* Kerric now shares its themes and corner badge with Nightboot, so both apps stay in step.
-
-**If you have an earlier version,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
-
-**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.6-beta/Kerric.dmg" length="9508543" type="application/octet-stream" sparkle:edSignature="K6kKWIg2nWPiWNxAamwfM1DwHy1MmXq1T82dQTaKXyTQaOirvR1IKrzHVyyocXe3Npb6ttlZ3CGN1K9+S40FDA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: qS9QmmzjQlcnSU2smsNwxgaP20un3MHsCSLxQJKvuAZ6ShuSbIwR1I8jpTfQ0Mv8hvTO8hvdTRWeGvfYU7wZCg==
-length: 5321
+edSignature: hY48diJficT/awE9dpkvcSqKhCZRz+aSLRbDtDq9t3RhnoIfJ8aeOkhYb9PXRysFwzGqCpqerOeoSmRrO1crAA==
+length: 5358
 -->
