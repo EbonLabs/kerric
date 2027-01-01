@@ -1,4 +1,4 @@
-// Search and the menu on phones. Everything can be read without them.
+// Search, the steps and the characters. Everything can be read without them.
 const root = document.currentScript.dataset.guide
 const plain = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’']/g, "")
 
@@ -9,11 +9,12 @@ function place(text, word) { const n = plain(text).indexOf(word); let i = 0, see
 function unfold() {
     let id; try { id = decodeURIComponent(location.hash.slice(1)) } catch { return }   // a mangled link, with a stray % in it
     const e = id && document.getElementById(id)
-    if (e && e.tagName === "DETAILS") { e.open = true; e.scrollIntoView() }
+    const fold = e && e.closest("details"); if (fold) { fold.open = true; e.scrollIntoView() }   // or something inside it, such as one key
 }
 addEventListener("hashchange", unfold); unfold()
 
-const box = document.querySelector(".search"), field = box.querySelector("input"), hits = box.querySelector(".hits")
+const box = document.querySelector(".search"), field = box?.querySelector("input"), hits = box?.querySelector(".hits")   // the front page has the board instead
+if (box) {
 let list, asked = 0
 box.hidden = false
 async function search() {
@@ -44,37 +45,36 @@ box.addEventListener("keydown", e => {
 hits.addEventListener("click", () => { hits.hidden = true })
 document.addEventListener("click", e => { if (!box.contains(e.target)) hits.hidden = true })
 addEventListener("keydown", e => { if (e.key === "/" && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); field.focus() } })
+}
 
-const menu = document.querySelector(".side button")
-if (menu) { const small = matchMedia("(max-width: 860px)"), fit = () => { menu.hidden = !small.matches }; fit(); small.addEventListener("change", fit)
-    menu.addEventListener("click", () => menu.setAttribute("aria-expanded", menu.getAttribute("aria-expanded") !== "true")) }
+// Cards that are folded away on a phone are open where there is room
+if (matchMedia("(min-width: 641px)").matches) for (const d of document.querySelectorAll("details[data-wide]")) d.open = true
+const gates = document.querySelector(".ways details")
+if (gates) { document.addEventListener("click", e => { if (!gates.contains(e.target)) gates.open = false }); gates.addEventListener("keydown", e => { if (e.key === "Escape") { gates.open = false; gates.firstElementChild.focus() } }) }
 
-// A soft light follows the pointer over the cards
-for (const c of document.querySelectorAll(".cards a")) c.addEventListener("pointermove", e => { const r = c.getBoundingClientRect(); c.style.setProperty("--x", e.clientX - r.left + "px"); c.style.setProperty("--y", e.clientY - r.top + "px") })
+// The characters. Without /shared/cast.js the pictures are only emptier
+const calm = matchMedia("(prefers-reduced-motion: reduce)"), someone = typeof cast !== "undefined"
+function drawn(kind, mouth) { if (!someone) return ""; const k = cast.kinds[kind]; return `<svg viewBox="${-k.w / 2} ${-k.h / 2} ${k.w} ${k.h}" aria-hidden="true">${k.draw(mouth)}</svg>` }
+function dress(e, what) { const [kind, mouth, colour] = what.split(" "); if (!someone) return; e.querySelector("svg:not(.cap)")?.remove(); e.style.setProperty("--c", cast.colours[colour]); e.style.setProperty("--d", -Math.random() * 5 + "s"); e.insertAdjacentHTML("afterbegin", drawn(kind, mouth)) }
+for (const e of document.querySelectorAll("[data-draw]")) dress(e, e.dataset.draw)
+let eye, due
+addEventListener("pointermove", e => { eye = e; due ||= requestAnimationFrame(() => { due = 0; for (const p of document.querySelectorAll(".rider .pupils, .set .pupils")) { const b = p.ownerSVGElement.getBoundingClientRect(), a = Math.atan2(eye.clientY - b.top - b.height / 2, eye.clientX - b.left - b.width / 2); p.setAttribute("transform", `translate(${(Math.cos(a) * 2.6).toFixed(1)} ${(Math.sin(a) * 2.6).toFixed(1)})`) } }) }, { passive: true })
 
-// Steps can be ticked off, and stay ticked until the tab is closed
-const calm = matchMedia("(prefers-reduced-motion: reduce)")
-document.querySelectorAll("main ol").forEach((list, n) => {
-    const key = "steps " + location.pathname + " " + n, items = [...list.children]; let did = []
+// Steps can be ticked off, and stay ticked until the tab is closed. The drive rides to the gate, and there is a party when it gets there
+document.querySelectorAll("ol.acts").forEach((list, n) => {
+    const key = "steps " + location.pathname + " " + n, items = [...list.children], gauge = list.parentNode.querySelector(".gauge"), party = document.querySelector(".party"); let did = []
     try { did = JSON.parse(sessionStorage.getItem(key)) ?? [] } catch {}
-    const ticks = items.map((li, i) => {
-        const b = document.createElement("button"); b.type = "button"; b.className = "tick"; b.setAttribute("aria-label", `Step ${i + 1} done`); b.title = "Tick this off"; li.prepend(b)
-        b.addEventListener("click", () => { const on = !did.includes(i); did = on ? [...did, i] : did.filter(x => x !== i); show(); if (on && did.length === items.length) party(b) }); return b
-    })
+    gauge.hidden = false
+    const ticks = items.map((li, i) => { const b = document.createElement("button"); b.type = "button"; b.className = "tick"; b.setAttribute("aria-label", `Done that, step ${i + 1}`); li.querySelector(".txt").append(b); b.addEventListener("click", () => { did = did.includes(i) ? did.filter(x => x !== i) : [...did, i]; show() }); return b })
     function show() {
-        items.forEach((li, i) => { li.classList.toggle("did", did.includes(i)); ticks[i].setAttribute("aria-pressed", did.includes(i)) })
+        items.forEach((li, i) => { const on = did.includes(i); li.classList.toggle("did", on); ticks[i].setAttribute("aria-pressed", on); ticks[i].textContent = on ? "Done!" : "Done that" })
         try { sessionStorage.setItem(key, JSON.stringify(did)) } catch {}
-        const old = list.nextElementSibling?.classList.contains("done") ? list.nextElementSibling : null, all = did.length === items.length
-        if (!all) old?.remove()
-        else if (!old) { const p = document.createElement("p"), again = document.createElement("button"); p.className = "done"; p.setAttribute("role", "status"); p.append("All done. Nice work!", again); again.type = "button"; again.textContent = "Start again"; again.addEventListener("click", () => { did = []; show(); ticks[0].focus() }); list.after(p) }
+        const full = did.length === items.length; gauge.style.setProperty("--p", did.length / items.length); gauge.firstElementChild.textContent = full ? "You're there!" : `${gauge.dataset.name}: ${did.length} of ${items.length}`
+        if (!party || party.hidden === !full) return
+        party.hidden = !full; for (const x of party.querySelectorAll(".confetti, button")) x.remove(); if (!full) return
+        const guests = party.querySelector(".guests"); guests.replaceChildren(...(someone ? [["usb", "pink"], ["drive", "blue"], ["sd", "violet"], ["floppy", "amber"]] : []).map(([kind, colour], i) => { const g = document.createElement("i"); g.style.cssText = `--w:${cast.kinds[kind].w}px;--n:${i}`; dress(g, `${kind} smile ${colour}`); return g }))
+        const b = document.createElement("button"); b.type = "button"; b.className = "tick"; b.textContent = "Start again"; b.addEventListener("click", () => { did = []; show(); list.scrollIntoView(); ticks[0].focus({ preventScroll: true }) }); party.querySelector("p").after(b)
+        if (!calm.matches) for (let i = 0; i < 30; i++) { const c = document.createElement("i"); c.className = "confetti"; c.style.cssText = `--x:${Math.random() * 100}%;--t:${-Math.random() * 2.4}s;--c:${["#a78bfa", "#ff7eb6", "#ffb454", "#6cb6ff", "#ff8a70", "#fff"][i % 6]}`; party.append(c) }
     }
     show()
 })
-function party(from) {
-    if (calm.matches) return
-    const r = from.getBoundingClientRect()
-    for (let i = 0; i < 22; i++) {
-        const s = document.createElement("i"), a = Math.random() * 2 * Math.PI, d = 50 + Math.random() * 110; s.className = "spark"; s.style.left = r.left + 12 + "px"; s.style.top = r.top + 12 + "px"; document.body.append(s)
-        s.animate([{ transform: "none", opacity: 1 }, { transform: `translate(${Math.cos(a) * d}px, ${Math.sin(a) * d + 40}px) scale(.2)`, opacity: 0 }], { duration: 700 + Math.random() * 500, easing: "cubic-bezier(.1, .7, .4, 1)" }).onfinish = () => s.remove()
-    }
-}
