@@ -7,6 +7,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Kerric</title>
         <sparkle:bundleIdentifier>com.ebonlabs.kerric</sparkle:bundleIdentifier>
         <item>
+            <title>0.11</title>
+            <pubDate>Sat, 02 Jan 2027 01:33:44 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Two fixes, one of them for Windows drives.
+
+* Tapping F12, Esc or another common key while a PC starts no longer leaves it stuck on Kerric's picture. Windows setup starts straight away.
+* When you say no to switching to a drive you just plugged in, Kerric no longer sometimes asks again.
+
+**If you have a Windows drive from an earlier version,** it still works if you don't press anything while the picture shows. To get the fix, make the drive again. Drives made with "Show Kerric first" turned off were never affected.
+
+The guide button now opens the guide at its new address, ebonlabs.com.
+
+**If you have an earlier version,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.11-beta/Kerric.dmg" length="10089222" type="application/octet-stream" sparkle:edSignature="+aJrRciHCGP9PJmO6w24AAwW9KdhlHONtayGW+MlgU0Mj1Zh0mE1aiB9sj5shatDbbbmotoaVwOsFAANWQ+3Bg=="/>
+        </item>
+        <item>
             <title>0.10</title>
             <pubDate>Thu, 31 Dec 2026 23:15:58 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -49,30 +73,9 @@ The button says "drive" when Kerric sees a drive instead of a card. The Wi-Fi na
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.9-beta/Kerric.dmg" length="9465301" type="application/octet-stream" sparkle:edSignature="ucvDSnqW8AW/3z4nghKtjm5vT0hwgEPPM9NDUe5KqQxDL4A7FeaZ5rztKv0bJ7ILpPJFSUPtM0m94AcWdMrMCg=="/>
         </item>
-        <item>
-            <title>0.8</title>
-            <pubDate>Thu, 31 Dec 2026 17:58:57 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>0.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Kerric is a bit more careful about which drive it picks, and tells you what to do next.
-
-* Kerric shows USB sticks and cards before external hard drives and SSDs, so a backup drive is less likely to be the one it picks first.
-* For most of the systems Kerric downloads, the last page now says what happens next, such as the address to open for Home Assistant.
-* When GitHub is busy, Kerric no longer mistakes a test version for the newest finished one.
-
-**If you have an earlier version,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
-
-**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.8-beta/Kerric.dmg" length="9446814" type="application/octet-stream" sparkle:edSignature="o20BOT2tUXRzv/TLbhVeLQO3ZfSAKXieEu7DujP7htbTI0lqQahyeUOm75ROH/IbgUldhx0NfrfZLffsI8MjCw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: /j9Q2KUn0wGdz9Orzos6JelGQv1Ot81vPSWp9/9/MsdIpLnCBnjPYCste/6omvhhRyhq+uq788IQG4+gJhoCDg==
-length: 5919
+edSignature: dvLWGMpujZ5XiA8eJOB3btsX4cjNXWlChNgGtKeowvYrCpX/BXRoXKFibZdeaMNqHOoF/dxv1Hgy54YZNeNZBQ==
+length: 6064
 -->
