@@ -41,6 +41,11 @@ const play = {
             busy = true; mark.textContent = yes ? "OK" : "NO"; mark.style.setProperty("--c", yes ? "#0d7a52" : "#c62f3a"); again(mark, "thump"); setTimeout(() => { if (last) { form.hidden = true; go.hidden = false } else { n++; show() } }, 2200) })
         go.addEventListener("click", () => { n = 0; show() }); show()
     },
+    // The one in the mirror wears the same. My own is another colour every time
+    themes() {
+        let turn = 0; say(1, "Does this one suit me?")
+        for (const b of $$(".stamp")) b.addEventListener("click", () => { const wears = b.dataset.wears.split(" "), lines = b.dataset.say.split("|"), n = wears.length > 1 ? turn++ % wears.length : 0; for (const o of $$(".stamp")) o.classList.toggle("on", o === b); for (const e of [$(".model"), $(".twin")]) { dress(e, "usb smile " + wears[n]); if (wears[n][0] === "#") e.style.setProperty("--c", wears[n]); again(e, "tada") } say(1, lines[n]) })
+    },
     trouble() {
         const desk = JSON.parse(set.dataset.desk), visitor = $(".visitor"); let n = -1, later; say(1, "Hello? Anybody?"); say(2, "Ring the bell, please")
         $(".bell").addEventListener("click", () => { clearTimeout(later); const d = desk[n = (n + 1) % desk.length]; again($(".bell"), "ding"); dress(visitor, d.draw); again(visitor, "come"); say(1, d.one); say(2, "Let me see..."); go.hidden = true; later = setTimeout(() => { say(2, d.two); go.href = d.to; go.hidden = false }, 1100) })
