@@ -4,17 +4,18 @@ $(".ask").hidden = false
 if (someone) for (const e of document.querySelectorAll("[data-wings]")) { e.style.setProperty("--c", cast.colours[e.dataset.wings]); e.innerHTML = drawn("usb", "smile").replace(/(<svg[^>]*>)/, '$1<path d="M-10 -14L-34 -44H-20L10 -14Z" fill="#fff"/><path d="M-40 -16L-54 -34H-44L-28 -16Z" fill="#fff"/>').replace("</svg>", '<path d="M-10 12L-30 40H-16L12 12Z" fill="#cfc8de"/></svg>') }
 
 // Looking something up. It finds the parts of a page too, and goes straight to them
-let list, asked = 0
-ask.addEventListener("input", async () => {
-    const q = plain(ask.value).split(/\s+/).filter(Boolean), mine = ++asked; if (!q.length) { flights.innerHTML = first; return }
-    try { list ??= (await (await fetch(root + "search.json")).json()).map(r => ({ r, title: plain(r[0]), all: plain(r.slice(0, 3).join(" ")), topic: Object.values(topics).find(t => r[3].startsWith(t.to)) })) } catch { return }
-    if (mine !== asked) return
+let list, asked = 0, search = Promise.resolve(true)   // whether the board has what was typed last
+ask.addEventListener("input", () => { search = look() })
+async function look() {
+    const q = plain(ask.value).split(/\s+/).filter(Boolean), mine = ++asked; if (!q.length) { flights.innerHTML = first; return true }
+    try { list ??= (await (await fetch(root + "search.json")).json()).map(r => ({ r, title: plain(r[0]), all: plain(r.slice(0, 3).join(" ")), topic: Object.values(topics).find(t => r[3].startsWith(t.to)) })) } catch { return false }
+    if (mine !== asked) return false
     const score = x => q.filter(w => x.title.includes(w)).length * 2 + (x.title.startsWith(q[0]) ? 1 : 0) + (x.r[1] ? 0 : .5), found = list.filter(x => q.every(w => x.all.includes(w))).sort((a, b) => score(b) - score(a)), seen = new Set()
     const rows = found.filter(x => !seen.has(x.r[3]) && seen.add(x.r[3])).slice(0, 6).map(({ r, topic: t }, n) => { const a = document.createElement("a"), i = document.createElement("i"), s = document.createElement("span"), m = document.createElement("small"); a.className = "flight " + t.colour; a.href = root + r[3]; a.style.setProperty("--n", n); i.textContent = t.gate; s.textContent = r[0]; m.textContent = t.status; m.className = t.mood; a.append(i, s, m); return a })
     if (!rows.length) { const p = document.createElement("p"); p.className = "none"; p.textContent = "No flights to there. Try one word, such as password, Windows or slow."; rows.push(p) }
-    flights.replaceChildren(...rows)
-})
-ask.addEventListener("keydown", e => { if (e.key === "Enter") flights.querySelector(".flight")?.click() })
+    flights.replaceChildren(...rows); return true
+}
+ask.addEventListener("keydown", async e => { if (e.key !== "Enter") return; const mine = search; if (await mine && mine === search) flights.querySelector(".flight")?.click() })
 addEventListener("keydown", e => { if (e.key === "/" && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); ask.focus() } })
 
 // Everybody gets a boarding pass before they go
