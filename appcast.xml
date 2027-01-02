@@ -7,6 +7,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Kerric</title>
         <sparkle:bundleIdentifier>com.ebonlabs.kerric</sparkle:bundleIdentifier>
         <item>
+            <title>0.14</title>
+            <pubDate>Sat, 02 Jan 2027 06:20:25 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Settings is tidier, with a page of its own for how Kerric looks and one for updates.
+
+* Settings has two tabs, Appearance and About.
+* About shows your version, its updates and what Kerric is built on.
+* The Update button stays in sight while you choose a theme.
+
+**Good to know**
+
+* Settings always opens on Appearance. "Check for updates" in the Kerric menu takes you to About.
+* The guide and the full licences are on About too.
+
+**If you have an earlier version,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.14-beta/Kerric.dmg" length="11654849" type="application/octet-stream" sparkle:edSignature="mRQJWhgw91PEU1rCLS/G7QHt1zQIfdAASz3LV+cYH2UrkSAxz5urjMrcxlcZyWnwggGBuChBw2HH5+TnckTxBQ=="/>
+        </item>
+        <item>
             <title>0.13</title>
             <pubDate>Sat, 02 Jan 2027 05:52:49 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -68,33 +94,9 @@ Also fixed:
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.12-beta/Kerric.dmg" length="10128749" type="application/octet-stream" sparkle:edSignature="Lvxm2DKyFjsnBTp3lhUGp8VLUYZIDg0T2HJZ+eIPLpDED0rY1xKtWHbLz9q30Vw+2rjnxAITzHZ153lvcVmfCw=="/>
         </item>
-        <item>
-            <title>0.11</title>
-            <pubDate>Sat, 02 Jan 2027 01:33:44 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>0.11</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Two fixes, one of them for Windows drives.
-
-* Tapping F12, Esc or another common key while a PC starts no longer leaves it stuck on Kerric's picture. Windows setup starts straight away.
-* When you say no to switching to a drive you just plugged in, Kerric no longer sometimes asks again.
-
-**If you have a Windows drive from an earlier version,** it still works if you don't press anything while the picture shows. To get the fix, make the drive again. Drives made with "Show Kerric first" turned off were never affected.
-
-The guide button now opens the guide at its new address, ebonlabs.com.
-
-**If you have an earlier version,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
-
-**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.11-beta/Kerric.dmg" length="10089222" type="application/octet-stream" sparkle:edSignature="+aJrRciHCGP9PJmO6w24AAwW9KdhlHONtayGW+MlgU0Mj1Zh0mE1aiB9sj5shatDbbbmotoaVwOsFAANWQ+3Bg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: i5FD6j1s3iieL1YTANv/cjsDp/1cw1epfTF0HjcY+P1YyhFajZGBmnCSv9lACng4NU38FOr0uQgwmNGWKhuwBQ==
-length: 7000
+edSignature: SBXaACDcZCJiHTQyH0BDNp08av6xU/giKISagGg6BmpI22ECSHFpn9XgstOUlBZr9c3860JXEmeri5587fxQCA==
+length: 6839
 -->
