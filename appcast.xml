@@ -7,6 +7,36 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Kerric</title>
         <sparkle:bundleIdentifier>com.ebonlabs.kerric</sparkle:bundleIdentifier>
         <item>
+            <title>0.13</title>
+            <pubDate>Sat, 02 Jan 2027 05:52:49 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Kerric now comes in three themes, and you can make your own.
+
+* Pick Ebon, Ember or Arctic in Settings, each in light and dark.
+* Make your own theme from one colour, with the black hole or a picture of yours.
+* Save a theme as a file to share, or add one somebody sent you.
+
+**Good to know**
+
+* To add a theme, open the file in Finder or drop it on Kerric's window. You see how it looks before you say yes.
+* Themes you make or add also show in Nightboot 0.44 and later on the same Mac.
+* A theme file only holds colours and pictures, and Kerric checks it before using it. Photos lose their location and other camera details.
+* Settings now scrolls if it doesn't fit in the window. When an update is ready, it's at the top.
+
+There's a new page about themes in [the guide](https://ebonlabs.com/kerric/guide/changing-the-theme/).
+
+**If you have an earlier version,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.13-beta/Kerric.dmg" length="11484169" type="application/octet-stream" sparkle:edSignature="OVyQjZZ5FazZCQz/0eHLrcjGZ86x4c218OrabYybb84gaJYUNOlaJXgxau3vpvWKKyFmJYgSGwyZkNvYadpnCg=="/>
+        </item>
+        <item>
             <title>0.12</title>
             <pubDate>Sat, 02 Jan 2027 02:57:45 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -62,33 +92,9 @@ The guide button now opens the guide at its new address, ebonlabs.com.
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.11-beta/Kerric.dmg" length="10089222" type="application/octet-stream" sparkle:edSignature="+aJrRciHCGP9PJmO6w24AAwW9KdhlHONtayGW+MlgU0Mj1Zh0mE1aiB9sj5shatDbbbmotoaVwOsFAANWQ+3Bg=="/>
         </item>
-        <item>
-            <title>0.10</title>
-            <pubDate>Thu, 31 Dec 2026 23:15:58 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.10</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Kerric can now set up a Raspberry Pi card, or a drive that a mini PC runs from.
-
-* The new button "Run a system from this card" has 31 systems for a Raspberry Pi or a PC, from Raspberry Pi OS to Home Assistant and retro games.
-* Fill in your Wi-Fi, a login and more before the first start, if the system can use them. All of it can be skipped, unless the system needs it.
-* Settings also work with a file of your own, when Kerric recognises the system.
-* Home Assistant has moved from Write an image to the new button.
-
-The button says "drive" when Kerric sees a drive instead of a card. The Wi-Fi name and password are kept on the card, where anyone who has it can read them. A login password only goes on scrambled.
-
-**If you have an earlier version,** you don't need to download anything. Kerric gets this version ready and asks you to restart. To get it straight away, go to Settings and choose Check for updates.
-
-**To install it for the first time,** you need a Mac with macOS 14 or later, Apple silicon or Intel. Open the disk image and drag Kerric into Applications. The app isn't notarised yet, so macOS blocks it the first time. Open it, choose Done, then go to System Settings, Privacy & Security, scroll down and choose Open Anyway.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/kerric/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/kerric/releases/download/v0.10-beta/Kerric.dmg" length="10059575" type="application/octet-stream" sparkle:edSignature="GRx2Ba4C2bZtwhvTyobZAleJGWHhKEnbFnaoz7sg1DV/belQemAbKFgnZoZgh9g11cvY6KEgJE2dlMlxTF9nBw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Izm1OMu363AagCxKfSVPLq5ORkZPjqMypE3XR1c3RApJUDuSdGzDCmOayX8S5RA3MZLK7BBhphWLIZ+LapGbBQ==
-length: 6889
+edSignature: i5FD6j1s3iieL1YTANv/cjsDp/1cw1epfTF0HjcY+P1YyhFajZGBmnCSv9lACng4NU38FOr0uQgwmNGWKhuwBQ==
+length: 7000
 -->
