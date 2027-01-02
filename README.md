@@ -1,12 +1,12 @@
-<p align="center"><a href="https://ebonlabs.github.io/kerric/"><img src="images/card.png" width="100%" alt="Kerric by Ebon Labs, out now in beta. Whatever your USB stick needs next"></a></p>
+<p align="center"><a href="https://ebonlabs.com/kerric/"><img src="images/card.png" width="100%" alt="Kerric by Ebon Labs, out now in beta. Whatever your USB stick needs next"></a></p>
 
-<p align="center"><a href="https://ebonlabs.github.io/kerric/"><b>Have a play with a pretend one</b></a>, right in your browser. No USB sticks will be harmed.</p>
+<p align="center"><a href="https://ebonlabs.com/kerric/"><b>Have a play with a pretend one</b></a>, right in your browser. No USB sticks will be harmed.</p>
 
 ### 👋 What is it?
 
 Kerric is a simple Mac app for the everyday USB jobs. Plug a stick in, say what you want to do with it, and Kerric sorts out the fiddly bits.
 
-It's from [Ebon Labs](https://ebonlabs.github.io/), and it's the little sibling of [Nightboot](https://github.com/EbonLabs/nightboot).
+It's from [Ebon Labs](https://ebonlabs.com/), and it's the little sibling of [Nightboot](https://github.com/EbonLabs/nightboot).
 
 <picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.webp"><img src="images/home.webp" width="100%" alt="Kerric's first page, with a drive called Road trip and buttons to write an image, run a system from it, get it ready or eject it"></picture>
 
@@ -56,7 +56,7 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's the little sibling 
 
 After that Kerric keeps itself up to date. Putting a system on a stick erases it, so check there is nothing on it you want to keep.
 
-Not sure where to start, or stuck on something? [Read the guide](https://ebonlabs.github.io/kerric/guide/).
+Not sure where to start, or stuck on something? [Read the guide](https://ebonlabs.com/kerric/guide/).
 
 Something not right, or missing? [Tell me about it](https://github.com/EbonLabs/kerric/issues).
 
@@ -64,7 +64,7 @@ Something not right, or missing? [Tell me about it](https://github.com/EbonLabs/
 
 - Checking a stick is really the size it says it is
 
-Need lots of systems on one drive? That's what [Nightboot](https://ebonlabs.github.io/nightboot/) is for.
+Need lots of systems on one drive? That's what [Nightboot](https://ebonlabs.com/nightboot/) is for.
 
 ### ☕ What it costs
 
